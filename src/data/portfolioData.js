@@ -1,359 +1,331 @@
 // ============================================================
-// portfolioData.js — Centralized configuration for Md Yusuf's Portfolio
+// portfolioData.js — Centralized configuration for Dishanth P I's Portfolio
 // All external links, personal info, and content in one place.
-// Update this file to change any content across the entire site.
 // ============================================================
 
 export const personalInfo = {
-  name: "Md Yusuf",
-  firstName: "Md Yusuf",
-  brandName: "Md Yusuf",
-  title: "Full Stack & Java Developer",
-  location: "Bhopal, India",
-  phone: "+91 99396-08743",
+  name: "Dishanth P I",
+  firstName: "Dishanth",
+  brandName: "Dishanth P I",
+  title: "AI & Data Science Engineer | Full-Stack Builder",
+  location: "Bengaluru, Karnataka, India",
+  phone: "+91 84312 65907",
   emails: {
-    primary: "mdyusufcse096@iesuniversity.ac.in",
-    secondary: "yusuf.rgpv@gmail.com",
+    primary: "Gowdadishanth2002@gmail.com",
+    secondary: "gowdadishanth2002@gmail.com",
   },
   summary:
-    "Aspiring software engineer and motivated B.Tech Computer Science student with solid skills in Java, Spring Boot, React, and Python. Passionate about building scalable full-stack applications with clean architecture and modern tech stacks.",
-  resumeUrl: "/Md_Yusuf_Resume_2026.pdf",
+    "AI & Data Science Engineer and B.E. student at BGSCET (VTU) with 2.5+ years of Audio Visual Engineering field experience. Passionate about building Agentic AI pipelines, Next.js full-stack applications, computer vision tools, and hackathon-winning solutions.",
+  resumeUrl: "/Dishanth_Resume.pdf",
 };
 
 export const socialLinks = {
-  github: "https://github.com/mdyusuf0",
-  linkedin: "https://linkedin.com/in/mdyusuf0",
-  instagram: "https://instagram.com/heyyusuffff",
+  github: "https://github.com/gowdadishanth",
+  linkedin: "https://linkedin.com/in/dishanth-pi-469632328",
+  instagram: "https://instagram.com/dishanth_gowda02",
 };
 
 export const heroContent = {
-  greeting: "Hi, I'm Md Yusuf",
-  titleHighlight: "Full Stack & Java Developer",
+  greeting: "Hi, I'm Dishanth P I",
+  titleHighlight: "AI & Data Science Engineer",
   subtitle:
-    "I build fast, scalable applications using Java, Spring Boot, MERN Stack, and Python.",
+    "I build Agentic AI pipelines, Next.js full-stack applications, and intelligent health & agri-tech platforms.",
   ctaPrimary: { text: "View My Work", href: "#projects" },
   ctaSecondary: {
     text: "Contact Me",
-    href: "mailto:mdyusufcse096@iesuniversity.ac.in?subject=Hiring Inquiry – Portfolio&body=Hello Md Yusuf,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
+    href: "mailto:Gowdadishanth2002@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello Dishanth,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
   },
-  ctaResume: { text: "Download Resume", href: "/Md_Yusuf_Resume_2026.pdf" },
+  ctaResume: { text: "Download Resume", href: "/Dishanth_Resume.pdf" },
 };
 
 export const aboutContent = {
   heading: "Hello!",
-  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Md Yusuf</span>, an aspiring software engineer based in Bhopal, India, dedicated to crafting clean, functional, and highly scalable full-stack applications.`,
-  techStack: ["Java", "Spring Boot", "MERN Stack"],
+  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Dishanth P I</span>, an AI & Data Science Engineer and B.E. student based in Bengaluru, India. With 2.5+ years of experience as an Audio Visual Engineer in live event operations across India, I specialize in building agentic AI workflows, Next.js web applications, and intelligent data systems.`,
+  techStack: ["Python", "Next.js / React", "Agentic AI & n8n"],
 };
 
 export const skillsContent = {
   badge: "My Process",
-  heading: "Here's how I turn ideas into real-world applications",
+  heading: "Here's how I turn ideas into intelligent systems",
   description:
-    "I follow a structured, creative, and highly technical approach to turn ideas into robust full-stack applications.",
+    "I follow a structured, hackathon-tested technical approach to solve real-world problems using Agentic AI, modern web frameworks, and clean data architecture.",
   cards: [
     {
       number: "01",
-      title: "Research",
-      text: "I start by understanding goals, user requirements, and technical constraints to lay a rock-solid foundation for the project.",
+      title: "Research & Problem Discovery",
+      text: "Analyzing user pain points, domain challenges, and dataset requirements to design viable AI and web solutions.",
     },
     {
       number: "02",
-      title: "Design",
-      text: "Crafting clean architecture, intuitive interfaces, and pixel-perfect wireframes that guarantee an engaging and accessible user experience.",
+      title: "System Architecture",
+      text: "Designing robust multi-agent pipelines, vector database schemas (pgvector), and intuitive Next.js/React frontends.",
     },
     {
       number: "03",
-      title: "Develop",
-      text: "Building scalable backends and responsive frontends using modern tech stacks and best practices.",
+      title: "Build & Orchestrate",
+      text: "Implementing LLM integrations (Claude API, GPT-4o), n8n automated workflows, and responsive UI components.",
     },
     {
       number: "04",
-      title: "Deploy",
-      text: "Rigorous testing, performance optimization, and seamless deployment to cloud infrastructure, followed by ongoing support.",
+      title: "Test & Deploy",
+      text: "Field testing, live event integration, performance optimization, and continuous deployment.",
     },
   ],
   endText: "Ready to ship!",
 };
 
-// Brand New Technical Skills Data
+// Technical Skills Data
 export const technicalSkills = {
   categories: [
     {
-      title: "Programming Languages",
+      title: "Programming & Web",
       skills: [
-        { name: "Java", level: 90 },
-        { name: "C++", level: 85 },
-        { name: "Python", level: 75 }
+        { name: "Python", level: 92 },
+        { name: "JavaScript / Node.js", level: 90 },
+        { name: "React / Next.js", level: 88 },
+        { name: "Three.js", level: 75 }
       ]
     },
     {
-      title: "Full Stack",
+      title: "AI & Agentic Systems",
       skills: [
-        { name: "MERN Stack", level: 90 },
-        { name: "HTML", level: 95 },
-        { name: "CSS", level: 90 },
-        { name: "JavaScript", level: 92 }
+        { name: "Claude API / OpenAI", level: 90 },
+        { name: "n8n Automation", level: 88 },
+        { name: "Supabase & pgvector", level: 85 },
+        { name: "RAG & Vector DBs", level: 85 }
       ]
     },
     {
-      title: "Backend",
-      skills: [
-        { name: "Spring Boot", level: 88 },
-        { name: "FastAPI", level: 75 },
-        { name: "REST APIs", level: 90 }
-      ]
-    },
-    {
-      title: "Databases",
-      skills: [
-        { name: "MongoDB", level: 88 },
-        { name: "MySQL", level: 85 },
-        { name: "Firebase", level: 80 }
-      ]
-    },
-    {
-      title: "Tools & Automation",
+      title: "Tools & Design",
       skills: [
         { name: "Git & GitHub", level: 90 },
+        { name: "Figma", level: 82 },
         { name: "VS Code", level: 95 },
-        { name: "Postman", level: 88 },
-        { name: "n8n", level: 82 },
-        { name: "MongoDB Compass", level: 85 },
-        { name: "Antigravity", level: 80 },
-        { name: "Codex", level: 75 }
+        { name: "OpenRouter", level: 85 }
       ]
     },
     {
-      title: "Computer Science Concepts",
+      title: "Hardware & AV Engineering",
       skills: [
-        { name: "Data Structures", level: 88 },
-        { name: "Algorithms", level: 85 },
-        { name: "DBMS", level: 86 },
-        { name: "OOP", level: 90 },
-        { name: "Software Engineering", level: 84 }
+        { name: "Audio Visual Systems", level: 95 },
+        { name: "Live Broadcasting Setup", level: 92 },
+        { name: "Field Troubleshooting", level: 90 },
+        { name: "Event Coordination", level: 88 }
       ]
     }
   ]
 };
 
-// Brand New Content Creation Data
+// Content Creation / Media Tech
 export const contentCreation = {
-  badge: "Cinematic Content",
-  heading: "Creative Direction & Cinematic Edits",
-  description: "Beyond coding, I craft visual stories with premium editing, color grading, and creative pacing.",
+  badge: "Field Experience",
+  heading: "Audio Visual & Event Engineering",
+  description: "2.5 years managing live broadcasting, AV setups, and large-scale tech event operations pan-India.",
   categories: [
     {
-      title: "Cinematic Reels",
-      description: "Visual stories crafted with cinematic lighting, premium color grading, and high-impact sound design.",
-      stats: "50+ Reels Created",
-      icon: "🎥"
+      title: "AV Systems Engineering",
+      description: "Deployed and operated high-end audio, visual, and broadcasting equipment for large live events.",
+      stats: "2.5+ Years Pan-India",
+      icon: "🎛️"
     },
     {
-      title: "Travel Videos",
-      description: "Immersive travel vlogs and aesthetic edits capturing cultures, landscapes, and visual rhythms.",
-      stats: "15+ Countries/Cities",
-      icon: "✈️"
+      title: "Hackathon Organizer & Builder",
+      description: "Organized Advaya @ BGSCET and actively competed in top national hackathons.",
+      stats: "8+ Hackathons",
+      icon: "🏆"
     },
     {
-      title: "Educational Reels",
-      description: "Fast-paced tech tutorials and educational content designed to simplify coding and software engineering.",
-      stats: "100k+ Views",
-      icon: "🧠"
-    },
-    {
-      title: "My Own Creative Edits",
-      description: "Experimental transitions, 3D overlays, and trendsetting visual effects that push creative bounds.",
-      stats: "Personal Projects",
+      title: "Agentic AI Workflows",
+      description: "Building automated AI pipelines with Claude API, n8n, and multi-agent memory.",
+      stats: "AI Pipelines",
       icon: "⚡"
+    },
+    {
+      title: "Kannada NLP & Voice Tech",
+      description: "Integrating regional language voice synthesis and AI chatbots for healthcare applications.",
+      stats: "Multilingual AI",
+      icon: "🎙️"
     }
   ]
 };
 
-// Brand New Leadership Data
+// Leadership Data
 export const leadershipList = [
   {
-    title: "IEEE Madhya Pradesh Section (Social Media Team)",
-    description: "Managed and coordinated digital content, driving audience engagement and designing interactive visual campaigns for tech events.",
-    role: "Social Media Coordinator",
-    badge: "Volunteer"
-  },
-  {
-    title: "Team Coordinator – Go-Kart International Racing 2K25",
-    description: "Led multi-disciplinary teams in project management, budget control, and logistics coordination for a high-profile international racing event.",
-    role: "Team Coordinator",
+    title: "Advaya @ BGSCET — Technical Event Organizer",
+    description: "Managed and coordinated technical competitions, hackathons, and participant engagement at BGSCET.",
+    role: "Hackathon Organizer",
     badge: "Leadership"
   },
   {
-    title: "5-Day MOE IDE Bootcamp, Roorkee",
-    description: "Participated in an intensive Innovation, Design, and Entrepreneurship Bootcamp organized by the Ministry of Education at IIT Roorkee.",
-    role: "Bootcamp Graduate",
+    title: "Sai Vidya IT Hackathon (2nd Place Winner)",
+    description: "Secured 2nd place building an innovative AI application under strict time constraints.",
+    role: "Hackathon Winner",
+    badge: "Award"
+  },
+  {
+    title: "NASA International Space Apps Challenge Participant",
+    description: "Built AI visualization tools analyzing NASA space science and archaeological datasets.",
+    role: "Participant",
+    badge: "Global Event"
+  },
+  {
+    title: "VTU Robothon & HackMarch Builder",
+    description: "Designed robotics and software prototypes for VTU-affiliated innovation hackathons.",
+    role: "Core Builder",
     badge: "Innovation"
-  },
-  {
-    title: "Hosted INFORIA Tech Summit Hackathon",
-    description: "Organized and hosted the flagship hackathon, managing registrations, mentoring participant teams, and coordinating judge evaluations.",
-    role: "Hackathon Organizer",
-    badge: "Co-Curricular"
-  },
-  {
-    title: "Event Coordinator & Anchoring – INFORIA 2K25",
-    description: "Coordinated technical events and served as the main stage anchor, speaking in front of large crowds and managing the summit flow.",
-    role: "Stage Anchor & Coordinator",
-    badge: "Public Speaking"
   }
 ];
 
-// Brand New Internships Data
+// Internships & Work Experience Data
 export const internshipsList = [
   {
-    organization: "Netlink, Bhopal",
-    role: "Data Analytics & BI Tools Intern",
-    duration: "June 2025 - August 2025",
-    skills: ["Data Analytics", "Business Intelligence", "Dashboard Design", "Data Modeling"],
-    tech: ["Lumenore", "MySQL", "Excel", "BI Tools"]
-  },
-  {
-    organization: "Canva",
-    role: "Visual Content Creator & Designer",
-    duration: "May 2024 - June 2024",
-    skills: ["Visual Designing", "Poster Design", "Team Branding", "Asset Creation"],
-    tech: ["Canva Pro", "Figma", "Canva Design Suite"]
-  },
-  {
-    organization: "CollegeTips.in",
-    role: "Web Development Intern",
-    duration: "1 Month (Offline)",
-    skills: ["Frontend Development", "Responsive Layouts", "API Testing", "Web Performance"],
-    tech: ["HTML5", "CSS3", "JavaScript", "Bootstrap"]
+    organization: "Freelance / Field Operations (Pan-India)",
+    role: "Audio Visual Engineer",
+    duration: "2021 – 2023 (2.5 Years)",
+    skills: ["AV Architecture", "Live Broadcasting", "System Troubleshooting", "Field Operations"],
+    tech: ["AV Systems", "Live Sound", "Video Switchers", "Broadcast Equipment"]
   }
 ];
 
-// Brand New Soft Skills Data
+// Soft Skills Data
 export const softSkillsList = [
-  { name: "Leadership", icon: "👑", desc: "Guiding teams, managing tasks, and driving project completion with shared vision." },
-  { name: "Public Speaking", icon: "🎤", desc: "Confident stage presence, anchoring summits, and delivering articulate technical ideas." },
-  { name: "Team Collaboration", icon: "🤝", desc: "Collaborating across fields, building racing carts, and engineering code in sync." },
-  { name: "Communication", icon: "💬", desc: "Clear, concise, and structured interactions in both business and technical contexts." },
-  { name: "Problem Solving", icon: "🧩", desc: "Breaking down complex engineering tasks into clean, logical, and modular pieces." },
-  { name: "Adaptability", icon: "🌟", desc: "Quick to pick up new frameworks like FastAPI, Spring Boot, or automation tools like n8n." },
-  { name: "Creativity", icon: "🎨", desc: "Blending cinematic aesthetics with software structure to build premium experiences." },
-  { name: "Time Management", icon: "⏰", desc: "Balancing B.Tech studies, event hosting, and developing robust software platforms." }
+  { name: "Field Troubleshooting", icon: "🛠️", desc: "Rapidly diagnosing and resolving hardware, audio, and software issues under live pressure." },
+  { name: "Team Leadership", icon: "👑", desc: "Guiding hackathon teams and coordinating event operations seamlessly." },
+  { name: "Hackathon Pacing", icon: "⏱️", desc: "Architecting, prototyping, and pitching working AI MVPs within 24-48 hour windows." },
+  { name: "Adaptability", icon: "🌟", desc: "Quickly learning emerging tech stacks like Next.js, Supabase, pgvector, and Claude API." },
+  { name: "Communication", icon: "💬", desc: "Bridging non-technical clients, live event crews, and software development teams." },
+  { name: "Problem Solving", icon: "🧩", desc: "Deconstructing complex agricultural and healthcare challenges into modular AI agents." }
 ];
 
 export const projects = [
   {
-    id: "foodmesh",
+    id: "surakshacare",
     number: "01",
-    badge: "🚀 Flagship Project",
-    title: "FoodMesh",
+    badge: "🚀 Featured Healthcare AI",
+    title: "SurakshaCare — Elderly Healthcare AI",
     description:
-      "FoodMesh — An enterprise-grade multi-tenant restaurant management and food ordering SaaS platform inspired by UrbanPiper. It enables restaurants to manage multiple outlets, menus, inventory, customers, staff, and orders through a scalable architecture with secure authentication, role-based access control, and real-time operations. Built with React, Next.js, NestJS, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Kubernetes, and AWS.",
-    techTags: [
-      "React",
-      "Next.js",
-      "NestJS",
-      "PostgreSQL",
-      "Redis",
-      "Kafka",
-      "Elasticsearch",
-      "Docker",
-      "Kubernetes",
-      "AWS",
-    ],
+      "An AI-powered elderly care platform featuring a family monitoring dashboard, Kannada voice chatbot, and multilingual support. Built with Next.js, Supabase, Claude API, TTS, and Kannada NLP.",
+    techTags: ["Next.js", "Supabase", "Claude API", "TTS", "Kannada NLP", "React"],
     links: {
-      github: "https://github.com/ersamirsingh/UrbanPiper",
+      github: "https://github.com/gowdadishanth",
       demo: null,
     },
     isFlagship: true,
   },
   {
-    id: "karigar",
+    id: "kairos",
     number: "02",
     badge: null,
-    title: "Karigar",
+    title: "KAIROS — Predictive Longevity Health Platform",
     description:
-      "A platform connecting local skilled workers with customers, featuring real-time search, worker profiles, and booking management with full database integration.",
-    techTags: ["React", "Node.js", "MongoDB", "Express", "REST API"],
+      "A predictive health platform featuring biological age estimation, health simulations, and personalized longevity recommendations using n8n, Supabase, pgvector, and GPT-4o.",
+    techTags: ["n8n", "Supabase", "pgvector", "GPT-4o", "AI Health"],
     links: {
-      github: "https://github.com/mdyusuf0/Karigar",
-      frontendDemo: "https://karigar-frontend.onrender.com",
-      backendApi: "https://karigar-zny2.onrender.com",
+      github: "https://github.com/gowdadishanth",
+      demo: null,
     },
     isFlagship: false,
   },
   {
-    id: "sentiment-analysis",
+    id: "agrisense",
     number: "03",
     badge: null,
-    title: "AI-Powered Sentiment Analysis",
+    title: "AgriSense AI — Smart Agriculture",
     description:
-      "A full-stack web application that analyzes citizen feedback using Artificial Intelligence to classify sentiments as positive, negative, or neutral. Features a responsive React frontend, a Node.js backend, MongoDB for data storage, and n8n automation for workflow orchestration — enabling real-time insights and efficient feedback management.",
-    techTags: ["React", "Node.js", "MongoDB", "n8n", "AI/ML", "REST API"],
+      "An Agentic AI and Computer Vision platform providing crop health insights, yield predictions, and automated farmer advisory via n8n workflows.",
+    techTags: ["Agentic AI", "Computer Vision", "n8n", "Python", "REST API"],
     links: {
-      github: "#", // Update when available
+      github: "https://github.com/gowdadishanth",
+      demo: null,
     },
     isFlagship: false,
   },
+  {
+    id: "nasa-space-app",
+    number: "04",
+    badge: null,
+    title: "NASA Space App — History & Archaeology Visualizer",
+    description:
+      "Built for the NASA International Space Apps Challenge — an AI visualization tool analyzing historical and archaeological data using NASA open science datasets.",
+    techTags: ["NASA APIs", "React", "Data Visualization", "JavaScript"],
+    links: {
+      github: "https://github.com/gowdadishanth",
+      demo: null,
+    },
+    isFlagship: false,
+  },
+  {
+    id: "agentic-pipeline",
+    number: "05",
+    badge: null,
+    title: "Agentic AI Pipeline & RAG Orchestrator",
+    description:
+      "End-to-end agentic automation pipeline featuring multi-agent orchestration, tool use, and RAG-powered memory for enterprise automation tasks.",
+    techTags: ["RAG", "Multi-Agent", "Claude API", "Node.js", "Vector DB"],
+    links: {
+      github: "https://github.com/gowdadishanth",
+      demo: null,
+    },
+    isFlagship: false,
+  }
 ];
 
 export const certificates = {
   featured: [
     {
-      name: "Oracle Cloud Infrastructure 2025",
-      issuer: "Oracle",
-      icon: "☁️",
+      name: "AI-First Software Engineering",
+      issuer: "SkillsBuild",
+      icon: "🧠",
     },
     {
-      name: "Programming in Java (94%)",
-      issuer: "NPTEL",
-      icon: "☕",
+      name: "Applied Generative AI",
+      issuer: "IBM SkillsBuild",
+      icon: "⚡",
     },
     {
-      name: "C Programming & Assembly Language",
-      issuer: "NPTEL",
-      icon: "⚙️",
+      name: "Intro to OpenAI GPT",
+      issuer: "OpenAI / SkillsBuild",
+      icon: "🤖",
     },
     {
-      name: "Technology Job Simulation",
-      issuer: "Deloitte",
-      icon: "💼",
+      name: "Prompt Engineering",
+      issuer: "SkillsBuild",
+      icon: "💬",
     },
     {
-      name: "Career Edge – IT Primer",
-      issuer: "TCS iON",
-      icon: "🎓",
+      name: "HackBlaze & HackMarch",
+      issuer: "Hackathon Certification",
+      icon: "🏆",
     },
     {
-      name: "Fundamentals of BI & Analytics",
-      issuer: "Lumenore",
-      icon: "📊",
+      name: "NASA Space Apps Challenge",
+      issuer: "NASA",
+      icon: "🚀",
     },
   ],
-  viewAllUrl:
-    "https://drive.google.com/file/d/1ObdGWtVSx8SsfR4AcbCySSd9LFXcAs9f/view?usp=sharing",
+  viewAllUrl: "https://github.com/gowdadishanth",
 };
 
 export const education = {
-  degree: "B.Tech – Computer Science & Engineering",
-  institution: "IES College of Technology (RGPV)",
-  cgpa: "8.35",
+  degree: "B.E. – Artificial Intelligence & Data Science",
+  institution: "BGSCET, Bengaluru (VTU-Affiliated)",
+  cgpa: "4th Semester",
   graduation: "2027",
-  twelfth: "12th Science – 81%",
-  tenth: "10th CBSE – 70%",
+  twelfth: "Diploma – Electrical & Electronics Engineering (KBTE)",
+  tenth: "Secondary School Education",
 };
 
 export const footerContent = {
   taglines: [
-    "Software Engineering & Web Dev",
-    "Java · Spring Boot · React",
-    "Full Stack Applications",
+    "AI & Data Science Engineering",
+    "Agentic AI · Next.js · Python",
+    "Smart Health & Agri-Tech Solutions",
   ],
-  credential: "B.Tech CSE · CGPA 8.35",
-  copyright: `© ${new Date().getFullYear()} Md Yusuf | Built with React`,
+  credential: "B.E. AI & DS · BGSCET (VTU)",
+  copyright: `© ${new Date().getFullYear()} Dishanth P I | Built with React`,
 };
 
-// EmailJS Configuration
-// Will read directly from environment variables in Vite (starting with VITE_)
 export const emailjsConfig = {
   serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID || "YOUR_EMAILJS_SERVICE_ID",
   templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "YOUR_EMAILJS_TEMPLATE_ID",
